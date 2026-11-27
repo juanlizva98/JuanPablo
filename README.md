@@ -32,5 +32,5 @@ Ingeniero Civil en Telecomunicaciones enfocado en **automatización de redes, in
 
 ### 📫 Contacto
 
-* **LinkedIn:** [linkedin.com/in/tu-usuario](https://linkedin.com/in/tu-usuario)
-* **Correo:** tu.correo@ejemplo.com
+* **LinkedIn:** [https://www.linkedin.com/in/juanpablolizardivaras/](https://www.linkedin.com/in/juanpablolizardivaras/)
+* **Correo:** juanpablolizardivaras@gmail.com
